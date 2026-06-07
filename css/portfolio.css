@@ -1,0 +1,308 @@
+/* Name: Leo Poudel
+Student ID: 11860714 */
+
+/* Universal selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* This is the Body*/
+body {
+    background-color: #272725;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif, Verdana;
+    margin: 20px;
+}
+
+/* For Headings */
+h1 {
+    text-align: center;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 36px;
+}
+
+h2 {
+    text-align: center;
+    color: #a8a8a8;
+    font-style: italic;
+    font-size: 24px;
+}
+
+/* For Paragraph alignment */
+p.left { text-align: left; }
+p.center { text-align: center; }
+p.right { text-align: right; }
+
+/* Links */
+a {
+    color: #3bd5ea;
+    text-decoration: underline;
+}
+
+a:hover {
+    text-decoration: line-through;
+}
+
+/* Navigation bar buttons */
+nav {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+nav a {
+    background-color: #454444;
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin: 5px;
+    display: inline-block;
+}
+
+/* Lists */
+ul {
+    list-style-type: square;
+    color: #ffffff;
+}
+
+ol {
+    list-style-type: upper-roman;
+    color: #ffffff;
+}
+
+.highlight {
+    color: rgb(188, 84, 27);
+    font-weight: bold;
+}
+
+#special {
+    color: #e41e1e;
+    font-style: italic;
+}
+
+div.section {
+    background-color: #454444;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+span.note {
+    color: rgba(126, 255, 0, 0.74);
+    font-style: italic;
+}
+
+/* This is Image sizing */
+img {
+    border-radius: 10px;
+    display: block;
+    margin: 10px auto;
+}
+
+/* Table styling */
+table {
+    width: 80%;
+    margin: auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid white;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #4e4c4b;
+}
+
+/* Footer styling */
+footer {
+    margin-top: 20px;
+    text-align: center;
+}
+
+/* Print friendly CSS */
+@media print {
+
+    body {
+        background-color: white;
+        color: black;
+        font-size: 18px;
+    }
+
+    nav {
+        display: none;
+    }
+
+    a {
+        color: black;
+        text-decoration: none;
+    }
+
+    img {
+        display: none;
+    }
+
+    table, th, td {
+        border: 1px solid black;
+    }
+}
+
+/* Navigation */
+nav a.active {
+    background-color: #4cbcbc;
+    color: #272725;
+}
+
+/*  This is to Form page styles */
+.form-container {
+    max-width: 700px;
+    margin: 20px auto;
+    background-color: #454444;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.form-container h2 {
+    text-align: left;
+    color: #4cbcbc;
+    font-style: normal;
+    margin-bottom: 15px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    color: #a8a8a8;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* Must fill required star for user */
+.required {
+    color: #e41e1e;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    background-color: #272725;
+    color: #ffffff;
+    border: 1px solid #4cbcbc;
+    border-radius: 4px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+.form-group input[type="text"]:focus,
+.form-group input[type="email"]:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #ffffff;
+}
+
+/* This is for radio and checkbox labels */
+.form-group input[type="radio"],
+.form-group input[type="checkbox"] {
+    margin-right: 8px;
+    accent-color: #4cbcbc;
+}
+
+.radio-group label,
+.checkbox-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: normal;
+    color: #ffffff;
+}
+
+/*  This is for submit and reset buttons */
+.btn-submit,
+.btn-reset {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.btn-submit {
+    background-color: #4cbcbc;
+    color: #272725;
+    font-weight: bold;
+}
+
+.btn-submit:hover {
+    background-color: #ffffff;
+}
+
+.btn-reset {
+    background-color: #454444;
+    color: #ffffff;
+    border: 1px solid #a8a8a8;
+}
+
+.btn-reset:hover {
+    background-color: #e41e1e;
+    border-color: #e41e1e;
+}
+
+/* Skills page cards */
+.skill-card {
+    background-color: #454444;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border-left: 4px solid #4cbcbc;
+}
+
+.skill-card h2 {
+    text-align: left;
+    color: #4cbcbc;
+    font-style: normal;
+    margin-bottom: 10px;
+}
+
+/*  This is the JavaScript page open form button */
+.open-form-btn {
+    display: inline-block;
+    background-color: #4cbcbc;
+    color: #272725;
+    padding: 12px 30px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 16px;
+    text-decoration: none;
+    margin-top: 15px;
+    cursor: pointer;
+    border: none;
+}
+
+.open-form-btn:hover {
+    background-color: #ffffff;
+    text-decoration: none;
+    color: #272725;
+}
+
+@media print {
+    .open-form-btn {
+        display: none;
+    }
+    .form-container {
+        background-color: white;
+        color: black;
+    }
+    .form-group input,
+    .form-group textarea {
+        border: 1px solid black;
+        background-color: white;
+        color: black;
+    }
+}

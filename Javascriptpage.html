@@ -1,0 +1,95 @@
+<!-- Name: Leo Poudel -->
+<!-- Student ID: 11860714 -->
+<!-- JavaScript Page, this opens the newsletter form in a new tab -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="utf-8">
+<meta name="author" content="Leo Poudel">
+<meta name="description" content="JavaScript Page - Volts Motors Newsletter">
+
+<title>JavaScript Page - Leo Poudel</title>
+
+<!--  This is the Website Logo/Icon -->
+<link rel="icon" href="images/favicon.ico" type="image/x-icon">
+
+<!-- This is the External CSS -->
+<link rel="stylesheet" href="css/portfolio.css">
+
+</head>
+
+<body>
+
+<!-- Navigation bar -->
+<nav>
+    <a href="index.html">Home</a>
+    <a href="lp_A3_about.html">About</a>
+    <a href="lp_A3_resume.html">Resume</a>
+    <a href="lp_A3_web_skills.html">Web Skills</a>
+    <a href="lp_A4_communication.html">Communication</a>
+    <a href="lp_A4_problemsolving.html">Problem Solving</a>
+    <a href="lp_A4_technical.html">Technical Skills</a>
+    <a href="Javascriptpage.html" class="active">JS &amp; Form</a>
+</nav>
+
+<!-- Website logo -->
+<img src="images/favicon.ico" alt="Website Logo" width="80">
+
+<h1>JavaScript &amp; Newsletter Form</h1>
+
+<hr>
+
+<!-- Explains what this page does -->
+<div class="section">
+    <h2>About This Page</h2>
+    <p>
+        This page demonstrates my JavaScript skills by using a button to open the
+        <span class="highlight">Volts Motors</span> newsletter signup form in a new tab.
+        The form is built with HTML, CSS and JavaScript and includes client-side validation.
+    </p>
+</div>
+
+<!-- What the form does -->
+<div class="section">
+    <h2>What the Form Does</h2>
+    <ul>
+        <li>Displays a welcome alert when the page loads</li>
+        <li>Collects first name, last name and email address</li>
+        <li>Asks for age range via radio buttons</li>
+        <li>Lets users select services they are interested in</li>
+        <li>Validates that name fields are not empty before submitting</li>
+        <li>Has a reset button to clear all fields</li>
+    </ul>
+</div>
+
+<!-- This is the button that opens the form in a new tab -->
+<div class="section">
+    <h2>Open the Newsletter Form</h2>
+    <p>Click the button below to open the Volts Motors newsletter signup form in a new tab.</p>
+
+    <!-- using onclick with window.open to open the form in a new tab -->
+    <button class="open-form-btn" onclick="openForm()">Open Newsletter Signup Form</button>
+</div>
+
+<!-- JavaScript to open the form in a new tab -->
+<script>
+
+    // this function opens the newsletter form in a new tab when the button is clicked
+    function openForm() {
+        window.open("lp_A4_newsletter_form.html", "_blank");
+    }
+
+</script>
+
+<!-- Footer -->
+<footer>
+<p>
+&copy; 2026 Leo Poudel. I am the copyright holder of all content used on this website.
+</p>
+</footer>
+
+</body>
+</html>

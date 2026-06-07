@@ -1,0 +1,148 @@
+<!-- Name: Leo Poudel -->
+<!-- Student ID: 11860714 -->
+<!-- Newsletter Signup Form -->
+<!-- This form is opened from Javascriptpage.html in a new tab -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="utf-8">
+<meta name="author" content="Leo Poudel">
+<meta name="description" content="Volts Motors Newsletter Signup">
+
+<title>Volts Motors - Newsletter Signup</title>
+
+<!-- This is the Website Logo/Icon -->
+<link rel="icon" href="images/favicon.ico" type="image/x-icon">
+
+<!-- External CSS -->
+<link rel="stylesheet" href="css/portfolio.css">
+
+<!-- Onload event fires the welcome alert -->
+<script>
+
+    // Shows Welcome alert when the page loads
+    window.onload = function() {
+        alert("Welcome to the Volts Motors Corporation - Newsletter Signup");
+    };
+
+    // Form validation function, this checks that name fields are not empty before submitting
+    function validateForm() {
+
+        // gets the values from the name fields
+        var firstName = document.getElementById("firstName").value;
+        var lastName = document.getElementById("lastName").value;
+
+        // checks if first name is empty
+        if (firstName.trim() === "") {
+            alert("Please enter your First Name. This field is required.");
+            return false; // stop the form from submitting
+        }
+
+        // checks if last name is empty
+        if (lastName.trim() === "") {
+            alert("Please enter your Last Name. This field is required.");
+            return false; // stop the form from submitting
+        }
+
+        // if both fields are filled in, show success and allow submit
+        alert("Thank you for signing up to the Volts Motors newsletter!");
+        return true;
+    }
+
+</script>
+
+</head>
+
+<!-- This onloads in body tag as a backup just in case -->
+<body>
+
+<!-- No navigation bar on this page because it opens in a new tab from Javascriptpage.html -->
+
+<h1>Volts Motors Corporation</h1>
+<h2>Newsletter Signup</h2>
+
+<hr>
+
+<!-- This is the form container -->
+<div class="form-container">
+
+    <!-- Form uses POST method  -->
+    <!-- Onsubmit calls the validation function -->
+
+    <form action="process_form.php" method="post" onsubmit="return validateForm()">
+
+        <!-- This is the Note about required fields -->
+        <p><span class="required">*</span> Indicates a required field</p>
+
+        <!-- First Name field - max 60 characters as required by this assignment -->
+        <div class="form-group">
+            <label for="firstName">First Name <span class="required">*</span></label>
+            <input type="text" id="firstName" name="firstName" maxlength="60" placeholder="Enter your first name">
+        </div>
+
+        <!-- Last Name field - max 60 characters as required by this assignment -->
+        <div class="form-group">
+            <label for="lastName">Last Name <span class="required">*</span></label>
+            <input type="text" id="lastName" name="lastName" maxlength="60" placeholder="Enter your last name">
+        </div>
+
+        <!-- Email Address field - max 60 characters as required by this assignment -->
+        <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" maxlength="60" placeholder="Enter your email address">
+        </div>
+
+        <!-- Age range - 5 radio buttons  -->
+        <div class="form-group">
+            <label>Age Range</label>
+            <div class="radio-group">
+                <label><input type="radio" name="ageRange" value="15-25"> 15-25</label>
+                <label><input type="radio" name="ageRange" value="26-35"> 26-35</label>
+                <label><input type="radio" name="ageRange" value="36-45"> 36-45</label>
+                <label><input type="radio" name="ageRange" value="46-55"> 46-55</label>
+                <label><input type="radio" name="ageRange" value="55+"> 55+</label>
+            </div>
+        </div>
+
+        <!-- Services of interest  -->
+
+        <!-- These are the 5 service areas for Volts Motors -->
+        <div class="form-group">
+            <label>Areas of Interest (select all that apply)</label>
+            <div class="checkbox-group">
+                <label><input type="checkbox" name="services" value="ev_sales"> EV Sales &amp; New Models</label>
+                <label><input type="checkbox" name="services" value="test_drives"> Test Drive Bookings</label>
+                <label><input type="checkbox" name="services" value="servicing"> Vehicle Servicing &amp; Maintenance</label>
+                <label><input type="checkbox" name="services" value="charging"> Home Charging Solutions</label>
+                <label><input type="checkbox" name="services" value="fleet"> Fleet &amp; Business Leasing</label>
+            </div>
+        </div>
+
+        <!-- Text area  -->
+        <div class="form-group">
+            <label for="comments">Additional Comments</label>
+            <textarea id="comments" name="comments" cols="60" rows="3" placeholder="Any questions or comments for us?"></textarea>
+        </div>
+
+        <!-- Submit and Reset buttons-->
+        <div class="form-group">
+            <input type="submit" class="btn-submit" value="Sign Up">
+            <input type="reset" class="btn-reset" value="Reset">
+        </div>
+
+    </form>
+
+</div>
+
+<!-- Footer -->
+<footer>
+<p>
+&copy; 2026 Volts Motors Corporation. All rights reserved.
+</p>
+</footer>
+
+</body>
+</html>
